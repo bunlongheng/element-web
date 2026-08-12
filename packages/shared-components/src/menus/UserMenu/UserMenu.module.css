@@ -28,13 +28,10 @@
         gap: var(--cpd-space-2x);
         > * {
             margin: auto;
-            max-width: 100%;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            overflow-wrap: break-word;
         }
 
         .displayname {
+            margin: auto;
             text-wrap: balance;
             text-align: center;
         }
@@ -68,6 +65,17 @@
             color: var(--cpd-color-icon-secondary);
         }
     }
+}
+
+/**
+ * Text elements in the profile. They have user-controlled content that needs to
+ * be constrained within the container, adding an ellipsis for overflow.
+ */
+.profileText {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    overflow-wrap: break-word;
 }
 
 .avatarWrapper {
