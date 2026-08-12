@@ -79,6 +79,14 @@
     text-align: center;
 }
 
+/**
+ * The display name in the manu has a max width but is allowed to break onto multiple lines,
+ * unlike the one in the trigger.
+ */
+.menuDisplayName {
+    max-width: 175px;
+}
+
 .avatarWrapper {
     position: relative;
     display: inline-flex;

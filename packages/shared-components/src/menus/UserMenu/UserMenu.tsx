@@ -171,7 +171,13 @@ export function UserMenuView({ vm, className }: UserMenuViewProps): JSX.Element 
             >
                 <section className={classNames(styles.profile, styles.profilePrimary)}>
                     {showAvatar && <Avatar id={userId} name={displayName} type="round" size="64px" src={avatarUrl} />}
-                    <Text className={classNames(styles.profileText)} type="body" size="lg" weight="semibold" as="span">
+                    <Text
+                        className={classNames(styles.profileText, styles.menuDisplayName)}
+                        type="body"
+                        size="lg"
+                        weight="semibold"
+                        as="span"
+                    >
                         {displayName}
                     </Text>
                     {showUserStatus && <SetStatusView vm={setStatusViewModel} />}
